@@ -24,7 +24,7 @@ export function TestimonialSlider() {
         </p>
       </div>
 
-      <div className="relative h-48 sm:h-64 md:h-80 flex items-center justify-center w-full animate-slide-up max-w-full overflow-hidden" style={{ animationDelay: '0.1s' }}>
+      <div className="relative h-64 sm:h-80 md:h-96 flex items-center justify-center w-full animate-slide-up max-w-full" style={{ animationDelay: '0.1s' }}>
         {/* Base Wavy Path */}
         <svg className="absolute w-full h-full opacity-10 pointer-events-none stroke-[#060606]" preserveAspectRatio="none" viewBox="0 0 1000 200">
           <path d="M-50,100 C150,200 250,0 500,100 C750,200 850,0 1050,100" fill="none" strokeWidth="2" strokeDasharray="6 6" />
@@ -38,7 +38,7 @@ export function TestimonialSlider() {
           <div className="absolute top-[60%] right-[15%] w-2 h-2 rounded-full bg-[#060606] opacity-30"></div>
         </div>
 
-        <div className="flex items-center justify-center gap-2 sm:gap-6 md:gap-14 relative z-10 w-full max-w-full overflow-hidden px-2">
+        <div className="flex items-center justify-center gap-2 sm:gap-6 md:gap-14 relative z-10 w-full max-w-full px-2">
           {testimonials.map((t, idx) => {
             const diff = Math.abs(idx - activeIndex);
             const isActive = idx === activeIndex;
