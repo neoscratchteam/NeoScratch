@@ -14,7 +14,7 @@ export const testimonials = [
     serviceType: 'Inventory & Business Management',
     link: '#',
     content: 'Smartstock helps us manage stock, branches, sales and more tools that help our business run smooth.',
-    avatar: 'RVH',
+    avatar: 'https://media.istockphoto.com/id/1840467357/photo/aisle-with-merchandise-at-a-hardware-store.jpg?s=612x612&w=0&k=20&c=GaU7L4Fg5OTSOOxqQFgULh6nZrFBHkWHpaTXHTGFCOE=',
   },
   {
     name: 'Ntabyera Ltd',
@@ -22,7 +22,7 @@ export const testimonials = [
     serviceType: 'Smartstock v3',
     link: '#',
     content: 'We run a drink store, electronic devices shop and a construction hardware shop — all daily operations powered by Smartstock v3.',
-    avatar: 'N',
+    avatar: 'https://thumbs.dreamstime.com/b/variety-energy-drinks-soda-soft-kuala-lumpur-malaysia-may-various-brands-product-bottles-cans-shelves-182274908.jpg',
   },
   {
     name: 'John',
