@@ -78,9 +78,9 @@ export function TestimonialSlider() {
                 aria-label={`View testimonial from ${t.name}`}
                 className={`relative rounded-full transition-all duration-700 ease-smooth flex-shrink-0 cursor-pointer hover:opacity-100 ${displayClass} ${sizeClass} ${opacityClass} ${yOffset} ${ringClass}`}
               >
-                {t.avatar === 'YOU' ? (
-                  <div className="w-full h-full rounded-full bg-[#060606] text-[#175A26] border border-[#175A26]/40 flex items-center justify-center font-black text-[10px] sm:text-base tracking-tighter shadow-md">
-                    YOU
+                {t.avatar && !t.avatar.startsWith('http') && !t.avatar.startsWith('/') ? (
+                  <div className="w-full h-full rounded-full bg-[#175A26] text-white border border-[#175A26]/40 flex items-center justify-center font-black text-[10px] sm:text-base tracking-tighter shadow-md">
+                    {t.avatar}
                   </div>
                 ) : (
                   <Image 

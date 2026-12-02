@@ -9,6 +9,22 @@ export const testimonials = [
     isSpecial: true,
   },
   {
+    name: 'Kayitare',
+    role: 'Owner, Right Vision Home Hardware Ltd',
+    serviceType: 'Inventory & Business Management',
+    link: '#',
+    content: 'Smartstock helps us manage stock, branches, sales and more tools that help our business run smooth.',
+    avatar: 'RVH',
+  },
+  {
+    name: 'Ntabyera Ltd',
+    role: 'Multi-Services Business Owner',
+    serviceType: 'Smartstock v3',
+    link: '#',
+    content: 'We run a drink store, electronic devices shop and a construction hardware shop — all daily operations powered by Smartstock v3.',
+    avatar: 'N',
+  },
+  {
     name: 'John',
     role: 'Founder & CEO, Bugajltd',
     serviceType: 'Business Management & Record System',
